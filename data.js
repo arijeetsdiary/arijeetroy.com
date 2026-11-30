@@ -14,7 +14,7 @@ const SITE_DATA = {
   projects: [
     {
       id: "Reef Credit",
-      badge: "OCTES · Junior Sustainability Project Engineer",
+      badge: "OCTES · Junior Environmental & Sustainability Project Engineer",
       date: "Aug 2026 – Present",
       title: "Reef Credit Algae Biostimulant Nutrient Management Project",
       image: "assets/images/reef_credit.png",
@@ -29,7 +29,7 @@ const SITE_DATA = {
     },
     {
       id: "Offshore Windfarm",
-      badge: "OCTES · Junior Sustainability Project Engineer",
+      badge: "OCTES · Junior Environmental & Sustainability Project Engineer",
       date: "Aug 2026 – Present",
       title: "Offshore Windfarm Energy Project",
       image: "assets/images/offshore_windfarm.png",
@@ -119,7 +119,7 @@ const SITE_DATA = {
   // ----------------------------------------------------------------
   experience: [
     {
-      title: "Junior Sustainability Project Engineer ",
+      title: "Junior Environmental & Sustainability Project Engineer ",
       org: "OCTES (OCT Emissions Solutions Pty Ltd)",
       period: "Aug 2026 – Present",
       location: "Melbourne, VIC",
